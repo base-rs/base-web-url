@@ -1,5 +1,9 @@
 # Releases
 
+## Unreleased
+
+- Declare Rust 1.88 as the minimum supported version in `rust-version`, the version the Bake development tooling requires: with an older version, Cargo's version-aware resolver selected two `bake` versions for the private task package, which then failed to build.
+
 ## v0.2.0
 
 - Add `FormParser`, a sans-I/O parser for `application/x-www-form-urlencoded` content and query strings, following the WHATWG URL Standard with strict decoding: it reports each complete name before its value, streams values in decoded pieces, and limits size, pair count, and name and value lengths.

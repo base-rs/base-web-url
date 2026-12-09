@@ -2,7 +2,7 @@
 name = "base-web-url"
 version = "0.2.0"
 edition = "2024"
-rust-version = "1.87"
+rust-version = "1.88"
 license = "MIT"
 description = "URL references, paths, and percent-encoding following RFC 3986, and application/x-www-form-urlencoded parsing"
 repository = "https://github.com/base-rs/base-web-url"
